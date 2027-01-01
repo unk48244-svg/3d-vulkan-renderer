@@ -10,7 +10,7 @@ vec3 vertices[4] = vec3[](
     vec3( 0.0,  0.5,  0.8)
 );
 
-// Triangle indices
+// triangle indices
 int indices[12] = int[](
     0, 1, 2,
     0, 3, 1,
